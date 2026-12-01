@@ -1,5 +1,7 @@
 # wireless-platform-devops
 
+**Live site:** [https://gerardrecinto.github.io/wireless-platform-devops/](https://gerardrecinto.github.io/wireless-platform-devops/)
+
 <p align="center">
   <img src="docs/assets/logo.svg" alt="wireless-platform-devops logo" width="160">
 </p>
